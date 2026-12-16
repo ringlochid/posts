@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posts · Leo</title>
+<link rel="canonical" href="https://ringlochid.me/posts/">
+<meta name="description" content="Leo’s notes on software and research.">
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#151516;--quiet:#5d6065;--rule:#dedfe2;--focus:#1857b0}
+@media(prefers-color-scheme:dark){:root{--paper:#141414;--ink:#f2f2f2;--quiet:#b4b5b8;--rule:#38383a;--focus:#9dc5ff}}
+body{background:var(--paper);color:var(--ink);width:min(790px,calc(100% - 48px));margin:clamp(44px,7vw,98px) auto 72px;font:clamp(18px,1.56vw,20px)/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.012em}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1,h2{font-weight:550;line-height:1.12;letter-spacing:-.04em;text-wrap:balance;margin:0}
+h1{font-size:clamp(37px,5.3vw,60px)}
+h2{font-size:clamp(25px,3.2vw,35px);margin:.5em 0}
+header a,time{font-size:16px;color:var(--quiet)}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+h2 a{text-decoration:none}
+a:hover,a:focus-visible{color:var(--focus);text-decoration:underline}
+article{margin-top:clamp(32px,5vw,56px);padding-top:28px;border-top:1px solid var(--rule)}
+p{margin:0;color:var(--quiet);text-wrap:pretty;max-width:63ch}
+</style>
+</head>
+<body>
+<header><h1>Posts</h1><a href="https://ringlochid.me/">Leo</a></header>
+<main>
+<article>
+<time datetime="2026-12">December 2026</time>
+<h2><a href="how-should-agents-share-context/">How should agents share context?</a></h2>
+<p>A coding agent handed off a task and left out the entire specification. I wanted to know what the next agent should get to see.</p>
+</article>
+</main>
+<script>
+if (location.protocol === 'file:') {
+  for (const link of document.querySelectorAll('article h2 a')) link.href += 'index.html'
+}
+</script>
+</body>
+</html>
